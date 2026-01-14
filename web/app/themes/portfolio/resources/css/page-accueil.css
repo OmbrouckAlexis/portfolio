@@ -1,0 +1,100 @@
+/* ========================================
+   STYLES SPÉCIFIQUES PAGE D'ACCUEIL
+   ======================================== */
+
+/* Hero Section - Titres */
+.hero h1 {
+  color: var(--color-text-dark);
+}
+
+.hero h2 {
+  color: var(--color-secondary);
+}
+
+/* Hero Section - Icônes */
+.hero svg {
+  color: var(--color-primary);
+}
+
+/* Hero Section - Cercle de fond */
+.hero-bg-circle {
+  background-color: var(--color-primary);
+  border-radius: 50%;
+}
+
+/* Hero Section - Fallback image */
+.hero-fallback {
+  background-color: #d4d4d4;
+}
+
+/* Infos Contact */
+.infos-contact p,
+.infos-contact a {
+  color: var(--color-text-dark);
+  font-size: 1.1rem;
+  font-family: 'Comfortaa', cursive;
+}
+
+/* Sections générales */
+.page-section {
+  background-color: var(--color-bg-light);
+}
+
+.page-section-title {
+  color: var(--color-primary);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 4rem;
+  letter-spacing: 0.1em;
+}
+
+/* Compétences - Icône */
+.skill-icon-wrapper {
+  background-color: var(--color-primary);
+  opacity: 0.1;
+}
+
+.skill-title {
+  color: var(--color-text-dark);
+}
+
+.skill-description {
+  font-family: 'Comfortaa', cursive;
+}
+
+/* Réalisations */
+.project-title {
+  color: var(--color-text-dark);
+}
+
+.project-description {
+  font-family: 'Comfortaa', cursive;
+}
+
+/* Timeline des expériences */
+.timeline-item {
+  font-family: 'Comfortaa', cursive;
+}
+
+.timeline-point {
+  background-color: var(--color-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-line {
+  background-color: var(--color-primary);
+  opacity: 0.2;
+}
+
+.experience-card {
+  border-left-color: var(--color-primary);
+}
+
+.experience-date {
+  background-color: #f9fafb;
+  color: #6b7280;
+}
+
+

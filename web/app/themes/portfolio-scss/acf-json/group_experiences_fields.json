@@ -1,0 +1,66 @@
+{
+    "key": "group_experiences_fields",
+    "title": "Expériences - Champs personnalisés",
+    "fields": [
+        {
+            "key": "field_experience_company",
+            "label": "Description",
+            "name": "experience_company",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Description de l'expérience ou de l'entreprise",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "100",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "Décrivez votre expérience...",
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_experience_date",
+            "label": "Date",
+            "name": "experience_date",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "La période (ex: 2020-2023, Depuis 2020)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "2020-2023",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "experiences"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Champs personnalisés pour les expériences professionnelles",
+    "show_in_rest": 0,
+    "display_title": "",
+    "modified": 1761691179
+}

@@ -1,0 +1,55 @@
+// ========================================
+// UTILITAIRES D'ESPACEMENT
+// ========================================
+
+// Padding
+.p-0 { padding: 0; }
+.p-1 { padding: $spacing-xs; }
+.p-2 { padding: $spacing-sm; }
+.p-4 { padding: $spacing-md; }
+.p-6 { padding: $spacing-lg; }
+.p-8 { padding: $spacing-xl; }
+.p-12 { padding: $spacing-2xl; }
+.p-16 { padding: $spacing-3xl; }
+
+.px-4 { padding-left: $spacing-md; padding-right: $spacing-md; }
+.px-6 { padding-left: $spacing-lg; padding-right: $spacing-lg; }
+.px-8 { padding-left: $spacing-xl; padding-right: $spacing-xl; }
+
+.py-4 { padding-top: $spacing-md; padding-bottom: $spacing-md; }
+.py-6 { padding-top: $spacing-lg; padding-bottom: $spacing-lg; }
+.py-8 { padding-top: $spacing-xl; padding-bottom: $spacing-xl; }
+.py-12 { padding-top: $spacing-2xl; padding-bottom: $spacing-2xl; }
+.py-16 { padding-top: $spacing-3xl; padding-bottom: $spacing-3xl; }
+
+// Margin
+.m-0 { margin: 0; }
+.m-1 { margin: $spacing-xs; }
+.m-2 { margin: $spacing-sm; }
+.m-4 { margin: $spacing-md; }
+.m-6 { margin: $spacing-lg; }
+.m-8 { margin: $spacing-xl; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mx-4 { margin-left: $spacing-md; margin-right: $spacing-md; }
+.mx-6 { margin-left: $spacing-lg; margin-right: $spacing-lg; }
+
+.my-4 { margin-top: $spacing-md; margin-bottom: $spacing-md; }
+.my-6 { margin-top: $spacing-lg; margin-bottom: $spacing-lg; }
+.my-8 { margin-top: $spacing-xl; margin-bottom: $spacing-xl; }
+
+.mb-3 { margin-bottom: 0.75rem; }
+.mb-4 { margin-bottom: $spacing-md; }
+.mb-6 { margin-bottom: $spacing-lg; }
+.mb-8 { margin-bottom: $spacing-xl; }
+.mb-12 { margin-bottom: $spacing-2xl; }
+.mb-16 { margin-bottom: $spacing-3xl; }
+
+.mt-4 { margin-top: $spacing-md; }
+.mt-6 { margin-top: $spacing-lg; }
+.mt-8 { margin-top: $spacing-xl; }
+
+// Space between
+.space-y-4 > * + * { margin-top: $spacing-md; }
+.space-y-6 > * + * { margin-top: $spacing-lg; }
+

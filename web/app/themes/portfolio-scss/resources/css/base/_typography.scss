@@ -1,0 +1,136 @@
+// ========================================
+// TYPOGRAPHIE
+// ========================================
+
+// Police pour les textes (Comfortaa)
+body,
+p,
+span,
+a,
+div,
+input,
+textarea,
+button,
+select,
+label {
+  font-family: $font-family-base;
+}
+
+// Polices pour les titres (Nunito)
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  font-family: $font-family-heading;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  margin-bottom: $spacing-md;
+}
+
+h1,
+.h1 {
+  font-size: $font-size-5xl;
+  
+  @include respond-to('md') {
+    font-size: $font-size-6xl;
+  }
+}
+
+h2,
+.h2 {
+  font-size: $font-size-4xl;
+}
+
+h3,
+.h3 {
+  font-size: $font-size-3xl;
+}
+
+h4,
+.h4 {
+  font-size: $font-size-2xl;
+}
+
+h5,
+.h5 {
+  font-size: $font-size-xl;
+}
+
+h6,
+.h6 {
+  font-size: $font-size-lg;
+}
+
+p {
+  margin-bottom: $spacing-md;
+}
+
+// Navigation utilise Comfortaa
+nav,
+nav a {
+  font-family: $font-family-base;
+}
+
+// Classes utilitaires pour les polices
+.font-title {
+  font-family: $font-family-heading;
+}
+
+.font-body {
+  font-family: $font-family-base;
+}
+
+// Prose (contenu riche)
+.prose {
+  line-height: 1.75;
+  
+  p {
+    margin-bottom: $spacing-lg;
+  }
+  
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin-top: $spacing-xl;
+    margin-bottom: $spacing-lg;
+  }
+  
+  ul,
+  ol {
+    list-style-position: inside;
+    margin-bottom: $spacing-lg;
+  }
+  
+  ul {
+    list-style-type: disc;
+  }
+  
+  ol {
+    list-style-type: decimal;
+  }
+  
+  a {
+    color: $color-primary;
+    text-decoration: underline;
+    
+    &:hover {
+      color: $color-primary-dark;
+    }
+  }
+  
+  &.prose-lg {
+    font-size: $font-size-lg;
+  }
+}
+
